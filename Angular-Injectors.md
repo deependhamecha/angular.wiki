@@ -9,6 +9,15 @@ A component can get services
 3. from the injector of its parent NgModule
 4. from the root injector.
 
+
+### How many types of providers do we have?
+Angular 2 offers us the following type of providers:
+
+- Class Provider (useClass)
+- FactoryProvider (useFactory)
+- Aliased Class Provider (useExisting)
+- Value Provider (useValue)
+
 Angular DI has a hierarchical injection system, which means that nested injectors can create their own service instances. Angular regularly creates nested injectors. Whenever Angular creates a new instance of a component that has providers specified in @Component(), it also creates a new child injector for that instance. Similarly, when a new NgModule is lazy-loaded at run time, Angular can create an injector for it with its own providers.
 
 A component's injector is a child of its parent component's injector, and inherits from all ancestor injectors all the way back to the application's root injector. 
