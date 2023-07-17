@@ -1,0 +1,1 @@
+![angular-component-lifecycle](https://github.com/deependhamecha/angular/assets/6953779/183a4c92-a0dc-48c0-be35-360f0c2a9325)
