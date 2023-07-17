@@ -1,6 +1,4 @@
-# Directives
-
-## Assigning value to directive
+# Assigning value to directive
 
 ```html
 <div appDude="red"></div>
@@ -10,7 +8,7 @@
 @Input('appDude') appDude: string;
 ```
 
-## Get Form Control Value inside Directive
+# Get Form Control Value inside Directive
 
 ```html
 <input type="text" [formControl]="someFormControl" myCustomDirective />
@@ -28,7 +26,7 @@ ngOnInit() {
 }
 ```
 
-## Structural Directive (unless)
+# Structural Directive (unless)
 ```ts
 @Input() set unless(condition: boolean) {
     if(!condition) {
