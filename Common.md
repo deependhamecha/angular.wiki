@@ -150,3 +150,11 @@ If you want to alias it, use `@Input('myname') name: string;` then `<my-c myname
 ```js
 getName.emit(name+' Dhamecha');
 ```
+
+# Local Reference
+```html
+<input type="text" [value]="name" (input)="changeName($event)" #mydude />
+<i>{{mydude.value}}</i>
+```
+or you can also pass it to a method argument
+or you can also access directly from component using `@ViewChild()`.
