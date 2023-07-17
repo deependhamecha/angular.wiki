@@ -1,4 +1,3 @@
-
 # To Create a component
 
 - Create a folder
@@ -92,4 +91,62 @@ You can cast the element target depending on the type of element.
 In your module
 ```js
 imports: [FormsModule]
+```
+
+
+
+## ngStyle
+```
+[ngStyle]="myStyle"
+```
+
+```
+myStyle = {backgroundColor: "red"}
+OR
+myStyle = {backgroundColor: getColor()}
+```
+
+## ngClass
+
+```css
+.online {
+  color: blue;
+}
+```
+```html
+<p [ngClass]="{online: getBooleanValue()}">Dude</p>
+```
+
+## ngFor
+
+```html
+<my-c *ngFor="let myc of mycs"></my-c>
+<p *ngFor="let a of array">{{a}}</p>
+```
+
+> If you need index then `*ngFor="let a of array; let i=index"`
+
+## @Input
+`@Input` takes in input.
+
+```js
+@Input name: string;
+```
+
+```html
+<my-c name="'Deepen'" />
+```
+
+If you want to alias it, use `@Input('myname') name: string;` then `<my-c myname="'Deepen'" />`
+
+## @Output
+
+`@Output` exports a value.
+
+```js
+@Output getName: new EventEmitter<string>;
+```
+
+```js
+getName.emit(name+' Dhamecha');
 ```
