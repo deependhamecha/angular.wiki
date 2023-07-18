@@ -43,4 +43,15 @@ export const routing: ModuleWithProviders = RouterModule.forChild(routes); // Yo
   declarations: [LazyComponent],
 })
 export class LazyModule {}
+
+
+/* OR ELSE
+Doesn't make a difference though, either you do NgModule export or JS module export.
+@NgModule({
+  imports: [RouterModule.forChild(routes)],
+  exports: [RouterModule],
+  declarations: [LazyComponent],
+})
+export class LazyModule {}
+*/
 ```
